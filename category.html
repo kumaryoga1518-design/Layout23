@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="category.css">
+</head>
+<body>
+      <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a href="#" class="brand" aria-label="WittyWitty home">
+        <div class="logo-wrap">
+          <!-- Replace src with your actual logo image -->
+          <img class="logo" src="Frame 427318985.png" alt="WittyWitty logo (animated color)" />
+           <span class="wordmark">WittyWitty</span>
+        </div>
+       
+      </a>
+
+      <ul class="menu" role="menubar" aria-label="Main menu">
+        <li role="none"><a role="menuitem" href="index.html" class="active">Home</a></li>
+        <li role="none"><a role="menuitem" href="#">Categories</a></li>
+        <li role="none"><a role="menuitem" href="gallery.html">Gallery</a></li>
+        <li role="none"><a role="menuitem" href="blog.html">Blogs</a></li>
+        <li role="none"><a role="menuitem" href="contact.html">Contact us</a></li>
+        <li role="none"><a role="menuitem" href="#">About us</a></li>
+      </ul>
+
+      <div class="search" role="search">
+        <input type="search" placeholder="Search" aria-label="Search" />
+        <button aria-label="Search">
+          <!-- magnifying glass -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"></circle>
+            <path d="M20 20l-3.2-3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </button>
+        <div class="actions" aria-label="Profile and actions">
+        <div class="avatar" aria-hidden="true">
+          <img src="Photo by Clem Onojeghuo.png" alt="Profile" class="profile-btn" id="profileToggle"/>
+        </div>
+        <a href="heart.html">
+        <button class="icon-btn" aria-label="Favorites">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 21s-6.5-4.35-9-7.7C-0.3 9.5 2.1 5 6.3 5c2.1 0 3.8 1.1 4.7 2.6C11.9 6.1 13.6 5 15.7 5c4.2 0 6.6 4.5 3.3 8.3C18.5 16.7 12 21 12 21z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button></a>
+        <a href="cart.html">
+        <button class="icon-btn" aria-label="Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6h14l-1.5 8.5a2 2 0 0 1-2 1.6H8.8a2 2 0 0 1-2-1.6L5 4H3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="9" cy="20" r="1.5" stroke="currentColor" stroke-width="2" fill="none"/>
+            <circle cx="17" cy="20" r="1.5" stroke="currentColor" stroke-width="2" fill="none"/>
+          </svg>
+        </button></a>
+        <button class="icon-btn" aria-label="Notifications">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M18 8a6 6 0 1 0-12 0c0 7-2 7-2 7h16s-2 0-2-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9.5 20a2.5 2.5 0 0 0 5 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+      </div>
+  <!-- Dropdown Menu -->
+  <div class="dropdown" id="dropdownMenu" aria-hidden="true">
+    <ul>
+      <li><a href="account.html">Account Information</a></li>
+      <li><a href="invoice.html">My Order</a></li>
+      <li><a href="order.html">Tracking Order</a></li>
+      <li><a href="password.html">Password Manager</a></li>
+      <li><a href="logout.html">Logout</a></li>
+    </ul>
+  </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <!-- hamburger icon -->
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      
+
+    <!-- Mobile drawer -->
+    <div class="drawer" id="drawer" role="dialog" aria-label="Mobile navigation">
+      <div class="drawer-inner">
+        <div class="search" role="search">
+          <input type="search" placeholder="Search" aria-label="Search in mobile" />
+          <button aria-label="Search in mobile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"></circle>
+              <path d="M20 20l-3.2-3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+          </button>
+        </div>
+        <ul class="menu" role="menubar">
+          <li role="none"><a role="menuitem" href="#" class="active">Home</a></li>
+          <li role="none"><a role="menuitem" href="#">Categories</a></li>
+          <li role="none"><a role="menuitem" href="#">Gallery</a></li>
+          <li role="none"><a role="menuitem" href="#">Blogs</a></li>
+          <li role="none"><a role="menuitem" href="#">Contact us</a></li>
+          <li role="none"><a role="menuitem" href="#">About us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<div class="container">
+    <div class="gift-box">
+      <img src="image 48.png" alt="Festive Gift Box" />
+     
+    </div>
+    <div class="mugs">
+      <img src="image 49.png" alt="Personalized Mugs" />
+   
+    </div>
+    <div class="photo-plaque">
+      <img src="image 50.png" alt="Custom Photo Plaque" />
+
+    </div>
+  </div>
+
+<div class="filter-header">
+    <h2>🎁 Categories</h2>
+    <button id="exploreBtn">Explore now</button>
+  </div>
+
+  <div class="dropdowns">
+    <div class="dropdown">
+      <button class="dropdown-btn" data-target="occasion">Occasion ▼</button>
+      <div class="dropdown-content" id="occasion">
+        <label><input type="radio" name="occasion" /> Birthday</label>
+        <label><input type="radio" name="occasion" /> Anniversary</label>
+        <label><input type="radio" name="occasion" /> Wedding</label>
+        <label><input type="radio" name="occasion" /> Engagement</label>
+         <label ><button>submit</button></label>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropdown-btn" data-target="gift">Gift type ▼</button>
+      <div class="dropdown-content" id="gift">
+        <label><input type="radio" name="gift" /> Personalized</label>
+        <label><input type="radio" name="gift" /> Home Decor</label>
+        <label><input type="radio" name="gift" /> Tech Gadgets</label>
+        <label><input type="radio" name="gift" /> Toys & Games</label>
+         <label ><button>submit</button></label>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropdown-btn" data-target="price">Price type ▼</button>
+      <div class="dropdown-content" id="price">
+        <label><input type="radio" name="price" /> Under $10</label>
+        <label><input type="radio" name="price" /> $10 – $25</label>
+        <label><input type="radio" name="price" /> $25 – $50</label>
+        <label><input type="radio" name="price" /> Over $200</label>
+        <label ><button>submit</button></label>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropdown-btn" data-target="delivery">Delivery ▼</button>
+      <div class="dropdown-content" id="delivery">
+        <label><input type="radio" name="delivery" /> Same-Day</label>
+        <label><input type="radio" name="delivery" /> Next-Day</label>
+        <label><input type="radio" name="delivery" /> Scheduled</label>
+        <label><input type="radio" name="delivery" /> Express</label>
+         <label ><button>submit</button></label>
+      </div>
+    </div>
+  </div>
+<div class="product-container">
+ <div class="product-card">
+    <div class="product-image">
+      <img src="image 54.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+ </div>
+ <div class="product-card">
+     <div class="product-image">
+      <img src="image 20.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+    </div>
+    <div class="product-card">
+     <div class="product-image">
+      <img src="image 21.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+  </div>
+  
+
+     <div class="product-card">
+     <div class="product-image">
+      <img src="image 22.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+  </div>
+  <div class="product-card">
+    <div class="product-image">
+      <img src="image 23.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+ </div>
+ <div class="product-card">
+     <div class="product-image">
+      <img src="image 24.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+    </div>
+    <div class="product-card">
+     <div class="product-image">
+      <img src="image 25.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+  </div>
+  
+
+     
+  <div class="product-card">
+    <div class="product-image">
+      <img src="image 26.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+ </div>
+ <div class="product-card">
+     <div class="product-image">
+      <img src="image 27.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+    </div>
+    <div class="product-card">
+     <div class="product-image">
+      <img src="image 55.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+  </div>
+  
+
+     <div class="product-card">
+     <div class="product-image">
+      <img src="image 18.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+  </div>
+  <div class="product-card">
+     <div class="product-image">
+      <img src="image 19.png" alt="Picture Frame Set" />
+      <div class="heart-icon" onclick="toggleHeart(this)" aria-label="Add to wishlist" title="Add to wishlist">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                   4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 
+                   14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+    </div>
+    <div class="product-content">
+      <h3 class="product-title">The Picture Frame Set</h3>
+      <p class="product-price">Rs: 1000 Per Package</p>
+      <div class="product-buttons">
+        <button class="btn btn-shop">Shop now</button>
+        <button class="btn btn-customize">Customize</button>
+      </div>
+    </div>
+  </div>
+  </div>
+   <footer>
+
+   <div class="footer-container">
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="Frame 427318985.png" alt="VibeyGifey Logo" />
+        <h2>VibeyGifey</h2>
+      </div>
+
+      <!-- Column 1 -->
+      <div class="footer-column">
+        <h4>Customer Service</h4>
+        <ul>
+          <li>My Account</li>
+          <li>Checkup</li>
+          <li>FAQ</li>
+          <li>Return</li>
+        </ul>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li>About Us</li>
+          <li>Blogs</li>
+          <li>Contact Us</li>
+          <li>Career</li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="footer-column">
+        <h4>Our Information</h4>
+        <ul>
+          <li>Privacy</li>
+          <li>Terms & Conditions</li>
+          <li>Customer Feedback</li>
+        </ul>
+      </div>
+
+      <!-- Column 4 -->
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <ul>
+          <li>Mobile: 123-456-789</li>
+          <li>Email: Vibeygif@gmail.com</li>
+          <li>Address: 12, North City-001</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="footer-social">
+      <span title="WhatsApp"><i class="fa-brands fa-whatsapp" style="color: whitesmoke;"></i></span>
+      <span title="Facebook"><i class="fa-brands fa-facebook" style="color: whitesmoke;"></i></span>
+      <span title="Instagram"><i class="fa-brands fa-instagram" style="color: whitesmoke;"></i></span>
+    </div>
+
+    <!-- Bottom Legal -->
+    <div class="footer-bottom">
+      © 2025 Gifteey.co. All rights reserved.
+      <a href="#">Terms & Conditions</a> |
+      <a href="#">Privacy Policy</a>
+    </div>
+  </footer>
+  <script src="category.js"></script>
+</body>
+</html>
